@@ -1,23 +1,33 @@
 import React from 'react'
-import Navber from "./Layout/Navber.jsx"
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Banner from './Layout/Banner.jsx'
 import Hero from './Layout/Hero.jsx'
 import Fashion from "./Layout/Fashion.jsx"
 import Footer from "./Layout/Footer.jsx"
-// import Container from "./Components/Container.jsx"
-// import Listitem from './Components/Listitem.jsx'
-// import Image from './Components/Image.jsx'
-// import banner from "./assets/banner.png"
-// import Flex from './Components/Flex.jsx'
+import Rootlayout from './Mizu/Rootlayout.jsx';
+import Login from './Mizu/Login.jsx';
+
 function App() {
+   const router = createBrowserRouter([
+    {
+    path: "/",
+    Component: Rootlayout,
+    children: [
+      { index: true, Component: Banner },
+      { path: "Hero", Component: Hero },
+      { path: "Fashion", Component: Fashion },
+       { path: "Footer", Component: Footer },
+      
+    ],
+  },
+  {
+      path: "/login",  
+      Component: Login,
+    },
+]);
   return (
-   <div>
-   <Navber />
-   <Banner/>
-   <Hero/>
-   <Fashion/>
-   <Footer/>
-   </div>
+ 
+  <RouterProvider router={router}/>
   )
 }
 

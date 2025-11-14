@@ -7,7 +7,7 @@ function Fashion() {
     return (
         <section >
             <Container>
-                <div className='pt-[200px]' >
+                <div className='pt-[170px]' >
                     <Flex>
                         <div className='w-1/2 '>
                             <Image src={image4} />
@@ -19,7 +19,7 @@ function Fashion() {
                             <p className='text-2xl font-semibold font-pop mt-[63px]'>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Arcu, odio pellentesque mattis pulvinar felis. At arcu ornare rhoncus, elementum non viverra. </p>
 
 
-                            <div className="mt-[130px] bg-[#FFF2D9] rounded-xl grid grid-cols-3 gap-4 text-center py-5 px-2 mb-[103px]">
+                            <div className="mt-[130px] bg-[#FFF2D9] rounded-xl grid grid-cols-3 gap-4 text-center py-5 px-2 mb-[75px]">
                                 <div className=''>
                                     <p className="text-[64px] font-bold text-gray-900">2010</p>
                                     <p className="text-gray-600 text-[28px] font-medium">Founded </p>

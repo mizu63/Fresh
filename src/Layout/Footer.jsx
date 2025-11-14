@@ -8,7 +8,7 @@ function Footer() {
     return (
         <section className='bg-[#CFA485] text-white mb-6 '>
             <Container>
-                <Flex className="pt-14 pb-[200px]">
+                <Flex className="pt-[175px] pb-[170px]">
                     <div className='w-[40%] pl-7'>
                      <h1  className='text-[64px] font-bold '>Best Seller Product</h1>
                     <p className='text-2xl font-bold mt-10'>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ac neque, velit tortor quam at donec etiam bibendum sagittis. Libero tempor, lacus amet, scelerisque neque mauris odio risus nec. Nisl, parturient at morbi morbi sit arcu. At integer maecenas tortor non lectus.</p>

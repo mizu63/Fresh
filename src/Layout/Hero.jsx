@@ -9,7 +9,7 @@ function Hero() {
     return (
         <section className='bg-white '>
             <Container>
-               <div className='pt-[217px] pb-10'>
+               <div className='pt-[147px] pb-30'>
                  <h1 className='text-[64px] font-fuk text-center font-bold w-full'>
                     New Collection
                 </h1>
